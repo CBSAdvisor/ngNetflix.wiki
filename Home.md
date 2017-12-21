@@ -1,3 +1,6 @@
-Welcome to the ngNetflix wiki!
 
-# Header 1, ## Header 2 and ### Header 3
+
+Domain architecture
+=====
+
+![](http://1.bp.blogspot.com/-f9QYYWLc1Uk/UoKzpDHYkkI/AAAAAAAACA4/OD1bq9MLYFY/s1600/DDD_png_pure.png)
